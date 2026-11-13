@@ -9,6 +9,6 @@
   },
   "scripts": {
     "preview": "notebooks preview --root docs --template template.html",
-    "build": "notebooks build --root docs --template template.html -- docs/*.html"
+    "build": "notebooks build --root docs --template template.html -- docs/*.html && cp -R docs/burnoff docs/.observable/dist/"
   }
 }
